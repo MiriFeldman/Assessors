@@ -1,0 +1,129 @@
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\bin\Debug\net7.0\DAL.deps.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\bin\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\bin\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\refint\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\DAL\obj\Debug\net7.0\ref\DAL.dll
+C:\Users\angular\Desktop\newProject\DAL\bin\Debug\net7.0\DAL.deps.json
+C:\Users\angular\Desktop\newProject\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+C:\Users\angular\Desktop\newProject\DAL\bin\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\DAL\bin\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\refint\DAL.dll
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+C:\Users\angular\Desktop\newProject\DAL\obj\Debug\net7.0\ref\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\bin\Debug\net7.0\DAL.deps.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\bin\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\bin\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\refint\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\DAL\obj\Debug\net7.0\ref\DAL.dll
+C:\Users\angular\Desktop\newProject\c#\DAL\bin\Debug\net7.0\DAL.deps.json
+C:\Users\angular\Desktop\newProject\c#\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+C:\Users\angular\Desktop\newProject\c#\DAL\bin\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\c#\DAL\bin\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\refint\DAL.dll
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+C:\Users\angular\Desktop\newProject\c#\DAL\obj\Debug\net7.0\ref\DAL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.deps.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\refint\DAL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\ref\DAL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.deps.json
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\refint\DAL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\ref\DAL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.deps.json
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.sourcelink.json
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\refint\DAL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\ref\DAL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.deps.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.sourcelink.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\refint\DAL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\ref\DAL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.deps.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.runtimeconfig.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\bin\Debug\net7.0\DAL.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.AssemblyReference.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfoInputs.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.AssemblyInfo.cs
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.csproj.CoreCompileInputs.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.sourcelink.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\refint\DAL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\DAL.genruntimeconfig.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\DAL\obj\Debug\net7.0\ref\DAL.dll

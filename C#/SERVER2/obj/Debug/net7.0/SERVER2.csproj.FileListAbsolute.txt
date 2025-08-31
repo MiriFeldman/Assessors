@@ -1,0 +1,710 @@
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Humanizer.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\BL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\BL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\bin\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\..Ayali Nechami Miri\newProject\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\appsettings.json
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\SERVER2.exe
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\SERVER2.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Humanizer.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\BL.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\BL.pdb
+C:\Users\angular\Desktop\newProject\SERVER2\bin\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CopyComplete
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.dll
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+C:\Users\angular\Desktop\newProject\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\appsettings.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\SERVER2.exe
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Humanizer.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\BL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\DAL.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\BL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\bin\Debug\net7.0\DAL.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CopyComplete
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+F:\תיקייה כללית חדש\שנה ב תשפה\קבוצה א\תלמידות\מירי י\projectttttt\c#\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\appsettings.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\SERVER2.exe
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\SERVER2.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Humanizer.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\BL.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\DAL.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\BL.pdb
+C:\Users\angular\Desktop\newProject\c#\SERVER2\bin\Debug\net7.0\DAL.pdb
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CopyComplete
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+C:\Users\angular\Desktop\newProject\c#\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.exe
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Humanizer.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CopyComplete
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+D:\Nechami\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.exe
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Humanizer.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.SERVER2.Microsoft.AspNetCore.StaticWebAssets.props
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.build.SERVER2.props
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.SERVER2.props
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.SERVER2.props
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.pack.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CopyComplete
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+E:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.staticwebassets.endpoints.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.exe
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Humanizer.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.sourcelink.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.Up2Date
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+D:\project\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.staticwebassets.endpoints.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.exe
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Humanizer.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.sourcelink.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.Up2Date
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+C:\D\פרויקטים\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.Development.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\appsettings.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.staticwebassets.endpoints.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.exe
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.deps.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.runtimeconfig.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\SERVER2.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Core.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Azure.Identity.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Humanizer.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.CodeDom.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Memory.Data.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\BL.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\bin\Debug\net7.0\DAL.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.AssemblyReference.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfoInputs.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.AssemblyInfo.cs
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.CoreCompileInputs.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cs
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.MvcApplicationPartsAssemblyInfo.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.sourcelink.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\scopedcss\bundle\SERVER2.styles.css
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.development.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.csproj.Up2Date
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\refint\SERVER2.dll
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.pdb
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\SERVER2.genruntimeconfig.cache
+C:\D\Projects\project - assessors\project from git\c-Project C#\c-ProjectServer\SERVER2\obj\Debug\net7.0\ref\SERVER2.dll
